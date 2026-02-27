@@ -1,0 +1,44 @@
+<!doctype html>
+<html>
+  <head>
+    <title>AstraCopilot</title>
+
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <div class="container">
+      <h1>AstraCopilot</h1>
+
+      <p class="subtitle">Agentic Multimodal Research Copilot</p>
+
+      <div class="upload-box glow">
+        <h3>Upload Research Paper</h3>
+
+        <input type="file" id="fileInput" />
+
+        <button onclick="upload()">Upload</button>
+      </div>
+
+      <div class="upload-box glow">
+        <h3>Ask Question</h3>
+
+        <input type="text" id="query" placeholder="Ask about the paper..." />
+
+        <button onclick="ask()">Ask</button>
+      </div>
+
+      <div class="answer-box glow">
+        <h3>Answer:</h3>
+
+        <pre id="answer"></pre>
+
+        <div class="sources" id="sources"></div>
+      </div>
+
+      <div class="footer">AstraCopilot © 2026</div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>

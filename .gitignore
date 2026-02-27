@@ -1,0 +1,20 @@
+# Environments
+venv/
+backend/venv/
+
+# Secrets & API Keys
+.env
+backend/.env
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Uploaded Data & Vector DBs
+data/
+backend/data/
+
+# OS/IDE generated files
+.vscode/
+.DS_Store
